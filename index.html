@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ambush, the barramundi sight-fishing game</title>
+<meta name="description" content="Sight-fish wild barramundi in the snags. Free on Google Play for Android.">
+<meta property="og:title" content="Ambush, the barramundi sight-fishing game">
+<meta property="og:description" content="Sight-fish wild barramundi in the snags. Free on Google Play for Android.">
+<meta property="og:image" content="https://saeedgranfar-lgtm.github.io/hero.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(barlow-latin-600-normal.woff2) format("woff2")}
+:root{--mud:#2a2611;--bone:#efe9d8;--sand:#c9b987;--fire:#e8a13a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--mud);color:var(--bone);font:400 1.125rem/1.55 Barlow,system-ui,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--bone);outline-offset:4px}
+.water{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:6vw;background:linear-gradient(180deg,rgba(42,38,17,0) 38%,rgba(42,38,17,.72) 76%,var(--mud) 100%),url(hero.jpg) 62% 50%/cover no-repeat}
+.water img{width:min(19rem,68vw);height:auto;display:block}
+.water p{max-width:34ch;margin:1.4rem 0 1.8rem;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.35}
+.get{align-self:flex-start;background:var(--fire);color:#231c05;font-weight:600;font-size:1.15rem;text-decoration:none;padding:.95rem 1.6rem;border-radius:.3rem}
+.get:hover{background:#f2b455}
+main{padding:3rem 6vw 2rem;display:grid;gap:3.5rem}
+.row{display:grid;grid-template-columns:3fr 2fr;gap:2.4rem;align-items:center}
+.row img{width:100%;height:auto;display:block}
+.row p{margin:0;max-width:46ch}
+.flip{grid-template-columns:2fr 3fr}
+.flip img{order:2}
+footer{padding:2rem 6vw 3rem;color:var(--sand);font-size:1rem}
+footer p{margin:.3rem 0}
+@media(max-width:46rem){.row,.flip{grid-template-columns:1fr;gap:1.1rem}.flip img{order:0}.water{background-position:0 0,74% 50%}}
+</style>
+</head>
+<body>
+<header class="water">
+  <img src="logo.webp" width="900" height="400" alt="Ambush">
+  <p>You can see every fish. The hard part is getting one to eat.</p>
+  <a class="get" href="https://play.google.com/store/apps/details?id=com.ambush.barra">Get Ambush on Google Play</a>
+</header>
+<main>
+  <section class="row">
+    <img src="green-water.jpg" width="1280" height="720" alt="A barramundi watching a lure beside a fallen log in green water" loading="lazy">
+    <p>Cast into the timber and watch wild barramundi notice your lure, follow it, stare at it and, if you work it right, boof it. The tide, the water temperature and the time of day change how they feed.</p>
+  </section>
+  <section class="row flip">
+    <img src="tackle-box.jpg" width="1280" height="720" alt="The Ambush tackle box with its six lures" loading="lazy">
+    <p>Free to play, with ads. One purchase unlocks the full version: all six lures and fishing spots, metre-plus barra, the live sounder view, all 12 songs and no ads. For Android phones and tablets.</p>
+  </section>
+</main>
+<footer>
+  <p>From PNG Fishing Tackle. Questions: <a href="mailto:pngtackle@gmail.com">pngtackle@gmail.com</a></p>
+  <p><a href="https://github.com/saeedgranfar-lgtm/Phone-Apps/blob/main/ambush/privacy-policy.md">Privacy policy</a></p>
+</footer>
+</body>
+</html>
